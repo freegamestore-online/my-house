@@ -35,9 +35,9 @@ export default defineConfig({
         ],
       },
       manifest: {
-        name: "APPNAME",
-        short_name: "APPNAME",
-        description: "APPNAME — free forever",
+        name: "My House",
+        short_name: "My House",
+        description: "My House — free forever",
         start_url: "/",
         display: "standalone",
         background_color: "#ffffff",

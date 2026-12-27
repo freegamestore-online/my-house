@@ -32,7 +32,7 @@ export default function App() {
   const [round, setRound] = useState(0);
   const [lit, setLit] = useState<Cell>(() => nextCell(null));
   const [pops, setPops] = useState<{ id: number; points: number; x: number; y: number }[]>([]);
-  const { highScore: best, updateHighScore: updateBest } = useHighScore("APPNAME-best");
+  const { highScore: best, updateHighScore: updateBest } = useHighScore("My House-best");
   const [isNewBest, setIsNewBest] = useState(false);
   const shownAt = useRef(0);
   const popId = useRef(0);
@@ -84,10 +84,10 @@ export default function App() {
 
   if (phase === "start") {
     return (
-      <GameShell topbar={<GameTopbar title="APPNAME" score={0} />}>
+      <GameShell topbar={<GameTopbar title="My House" score={0} />}>
         <GameAuth />
         <StartScreen
-          title="APPNAME"
+          title="My House"
           tagline="Tap the light, fast."
           howToPlay={HOW_TO_PLAY}
           onPlay={start}
@@ -101,7 +101,7 @@ export default function App() {
     <GameShell
       topbar={
         <GameTopbar
-          title="APPNAME"
+          title="My House"
           showScore
           score={score}
           stats={[{ label: "Best", value: best }]}
