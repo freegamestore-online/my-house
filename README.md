@@ -1,14 +1,13 @@
-# template-game-grid
+# My House
 
-## Mobile viewport defaults
+A free game on [FreeGameStore](https://freegamestore.online). Look after your own house: fix leaks and breakdowns, pay the bills, do odd jobs for neighbours, decorate every room and renovate the whole place.
 
-The app starts at device width with page zoom restricted by the viewport meta tag
-and `touch-action: pan-x pan-y` in `web/src/index.css`. The root clips horizontal
-page overflow; vertical scrolling and explicit inner scrollers remain available.
-Keep layouts responsive at 320px and put wide tables/carousels in their own scroll
-containers. Maps and game canvases can handle their own gestures.
+- `web/src/game/data.ts`: rooms, prices, problems, bills, upgrades and tools
+- `web/src/game/sim.ts`: the rules, with no drawing in it
+- `web/src/game/mini.ts`: the repair games
+- `web/src/game/art.ts`, `house.ts`: the drawing
+- `web/src/game/stage.ts`: joins the rules, the canvas and the buttons
 
-These defaults also apply when launched from the home screen. Browser or accessibility
-settings can override zoom restrictions. FGS compliance requires the viewport zoom
-restriction; provide game-level zoom controls for maps or images instead of removing
-it. Keep the app's text-size controls available.
+`pnpm install && pnpm dev` runs it. `pnpm test` checks the rules.
+
+MIT licence. No ads, no accounts, no tracking of its own.

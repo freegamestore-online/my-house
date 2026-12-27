@@ -4,10 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/check-styling.mjs && tsc -b && vite build",
+    "build": "node scripts/check-styling.mjs && node scripts/make-icons.mjs && tsc -b && vite build",
     "preview": "vite preview",
-    "check:styling": "node scripts/check-styling.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "check:styling": "node scripts/check-styling.mjs"
   },
   "dependencies": {
     "@freegamestore/games": "^0.20.3",
