@@ -279,7 +279,7 @@ const ITEMS: Record<RoomId, Record<string, Draw>> = {
       else { oval(g, 224, 158, 8, 2.5, "#c4b79c"); box(g, 238, 150, 8, 10, 1, "#8f8872"); }
       worn(g, s, 196, 161, 58, 5);
     },
-    light: (g, p, s, e) => hang(g, p, s, 172, e),
+    light: (g, p, s, e) => hang(g, p, s, 126, e),
   },
   living: {
     sofa: (g, p, s) => {
@@ -498,7 +498,7 @@ function frame(g: Pen, x: number, y: number, w: number, h: number, p: Pal, s: St
 
 /** Where each piece sits, for small pictures of it: x, y, width, height. */
 export const SPOT: Record<RoomId, Record<string, [number, number, number, number]>> = {
-  kitchen: { units: [4, 106, 140, 106], cooker: [132, 44, 64, 168], fridge: [254, 78, 62, 134], table: [188, 138, 76, 76], light: [148, 8, 48, 50] },
+  kitchen: { units: [4, 106, 140, 106], cooker: [132, 44, 64, 168], fridge: [254, 78, 62, 134], table: [188, 138, 76, 76], light: [102, 8, 48, 50] },
   living: { sofa: [22, 130, 136, 84], tv: [200, 98, 112, 114], lamp: [146, 86, 48, 126], rug: [64, 200, 176, 30], picture: [106, 38, 70, 58] },
   bedroom: { bed: [10, 98, 148, 114], wardrobe: [244, 58, 72, 154], side: [152, 132, 44, 80], rug: [142, 202, 116, 30], picture: [32, 38, 60, 52] },
   bathroom: { bath: [4, 110, 146, 102], basin: [150, 52, 60, 160], toilet: [206, 122, 60, 90], washer: [258, 140, 58, 72] },
